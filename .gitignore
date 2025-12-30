@@ -1,0 +1,11 @@
+# Data - NEVER commit raw healthcare data
+data/
+outputs/
+
+# Python
+__pycache__/
+venv/
+.env
+.ipynb_checkpoints/
+*.csv
+*.parquet
